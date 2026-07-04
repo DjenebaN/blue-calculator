@@ -1,0 +1,51 @@
+<!--- index.html → content inside the window -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>CALCULATOR</title>
+</head>
+<body>
+
+    <div id="display">ENTER</div>
+    <div id="digits">
+        <button class="digitButton" onclick="addToDisplay('1')"> 1 </button>
+        <button class="digitButton" onclick="addToDisplay('2')"> 2 </button>
+        <button class="digitButton" onclick="addToDisplay('3')"> 3 </button>
+        <button class="digitButton" onclick="addToDisplay('4')"> 4 </button>
+        <button class="digitButton" onclick="addToDisplay('5')"> 5 </button>
+        <button class="digitButton" onclick="addToDisplay('6')"> 6 </button>
+        <button class="digitButton" onclick="addToDisplay('7')"> 7 </button>
+        <button class="digitButton" onclick="addToDisplay('8')"> 8 </button>
+        <button class="digitButton" onclick="addToDisplay('9')"> 9 </button>
+        <button class="digitButton" onclick="addToDisplay('0')"> 0 </button>
+
+        <button class="digitButton" onclick="addPoint('.')"> . </button>
+
+    </div>
+
+    <div id="operators">
+        <button class="operatorButton" onclick="addOperator('+')"> + </button>
+        <button class="operatorButton" onclick="addOperator('-')"> - </button>
+        <button class="operatorButton" onclick="addOperator('*')"> * </button>
+        <button class="operatorButton" onclick="addOperator('/')"> / </button>
+        
+
+        <button class="operatorButton" onclick="removeToDisplay()"> <- </button>
+
+        <button class="operatorButton" onclick="totalDisplay()"> = </button>
+
+        <button class="operatorButton" onclick="eraseHistory()"> ERASE </button>
+    </div>
+
+    <div id="history">
+
+    </div>
+
+
+</body>
+
+<script src="render.js"></script>
+</html>
